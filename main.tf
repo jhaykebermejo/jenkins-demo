@@ -12,7 +12,7 @@ provider "aws" {
 }
 
 resource "aws_instance" "jenkins_ec2" {
-  ami           = "ami-0a59248a6294cece2" # (example, pwedeng palitan depende region)
+  ami           = "ami-02dd44faa40720bb8" # (example, pwedeng palitan depende region)
   instance_type = "t2.micro"
 
   tags = {
