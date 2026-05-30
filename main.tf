@@ -16,6 +16,6 @@ resource "aws_instance" "jenkins_ec2" {
   instance_type = "t2.micro"
 
   tags = {
-    Name = "Jenkins-Terraform-EC2"
+    Name = "Jenkins-Automation"
   }
 }
